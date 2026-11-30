@@ -5,8 +5,9 @@ class Solution:
         c=0
         if min(nums)<k:
             return -1
-        for i in range(len(nums)):
+        """for i in range(len(nums)):
             if nums[i]>k:
                 c+=1
-        return c
+        return c"""
+        return len({x for x in nums if x>k})
         
